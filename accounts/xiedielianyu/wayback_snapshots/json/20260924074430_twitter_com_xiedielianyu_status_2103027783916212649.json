@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2016171535179120642",
+    "conversation_id": "2103027783916212649",
+    "created_at": "2026-09-24T07:44:30.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-24T08:44:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2103027783916212649"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Qingning_321/s…",
+          "end": 146,
+          "expanded_url": "https://twitter.com/Qingning_321/status/2102788522499555424",
+          "start": 123,
+          "url": "https://t.co/Co05CkPQLe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103027783916212649",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102788522499555424",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "接受程度\n称呼   自指 他指\n男的    🟩    🟩\n男娘    🟩    🟩\n伪娘    🟩    🟩\n药娘    🟩    🟩\n跨女    🟩    🟩\n女的    🟨    🟩\n小猫    🟩    🟩\nmtf      🟩    🟩 https://t.co/Co05CkPQLe"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2016171535179120642",
+        "conversation_id": "2103027783916212649",
+        "created_at": "2026-09-24T07:44:30.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T08:44:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103027783916212649"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Qingning_321/s…",
+              "end": 146,
+              "expanded_url": "https://twitter.com/Qingning_321/status/2102788522499555424",
+              "start": 123,
+              "url": "https://t.co/Co05CkPQLe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103027783916212649",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102788522499555424",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "接受程度\n称呼   自指 他指\n男的    🟩    🟩\n男娘    🟩    🟩\n伪娘    🟩    🟩\n药娘    🟩    🟩\n跨女    🟩    🟩\n女的    🟨    🟩\n小猫    🟩    🟩\nmtf      🟩    🟩 https://t.co/Co05CkPQLe"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988955310481096704",
+        "conversation_id": "2102788522499555424",
+        "created_at": "2026-09-23T15:53:46.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T16:53:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102788522499555424"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/PinkCatLoveSky…",
+              "end": 150,
+              "expanded_url": "https://twitter.com/PinkCatLoveSky/status/2102287217339318667",
+              "start": 127,
+              "url": "https://t.co/4tXTOiGRG0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102788522499555424",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1324,
+          "like_count": 1,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102287217339318667",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "接受程度\n称呼   自指 他指\n男的    🟩    🟩\n男娘    🟩    🟩\n伪娘    🟩    🟩\n药娘    🟩    🟩\n跨女    🟩    🟩\n女的    🟩    🟩\n貓         🟩    🟩\nmtf      🟩    🟩 https://t.co/4tXTOiGRG0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T15:29:10.000Z",
+        "description": "出厂日期2010.2.17，hrt2026.9.11；可以叫我谢雨或者糖衣，现实是巨无敌内向小屁孩！欢迎来找我聊天呀！（求你们了找我聊天吧😭）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiedielianyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiedielianyu",
+                "start": 0,
+                "url": "https://t.co/aSuxbuRed6"
+              }
+            ]
+          }
+        },
+        "id": "2016171535179120642",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2103027783916212649",
+        "name": "谢蝶恋雨🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069391030567510394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016171535179120642/1776142962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102734110351593473/B_VVPh4D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 303,
+          "following_count": 69,
+          "like_count": 581,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 808
+        },
+        "url": "https://t.co/aSuxbuRed6",
+        "username": "xiedielianyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-13T13:02:01.000Z",
+        "description": "INFP/双相/抑郁/割腕/深柜/亚文化/MyGO/理想主义/社民/164cm/51kg/生产日期2013.5.27/13岁初中废柴/容貌焦虑/留发中/长三角小县城挣扎/抖m/三角洲/音游/二次元/死宅/hrt(未来)/上学中/狱般的原生家庭/互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/qingning_321",
+                "end": 23,
+                "expanded_url": "http://t.me/qingning_321",
+                "start": 0,
+                "url": "https://t.co/OXJWROuCSO"
+              }
+            ]
+          }
+        },
+        "id": "1988955310481096704",
+        "is_identity_verified": false,
+        "location": "柠檬树",
+        "most_recent_tweet_id": "2102791547389657387",
+        "name": "青柠好苦喵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988955310481096704/1789289146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101655669115920384/ECJJH-vs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 156,
+          "following_count": 691,
+          "like_count": 376,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 159
+        },
+        "url": "https://t.co/OXJWROuCSO",
+        "username": "Qingning_321",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

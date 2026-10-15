@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2016171535179120642",
+    "conversation_id": "2103515776254980241",
+    "created_at": "2026-09-25T16:03:37.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T17:03:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103515776254980241"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2063632258897252352",
+          "start": 3,
+          "username": "Lanan_2984"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103515776254980241",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103478789640782120",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lanan_2984: 100fo抽奖\n因为没办法寄东西所以我折现了\n一等奖：35r\n二等奖：20r\n三等奖：15r\n还请不要嫌弃\n关注转帖，截止10.1"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2016171535179120642",
+        "conversation_id": "2103515776254980241",
+        "created_at": "2026-09-25T16:03:37.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T17:03:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103515776254980241"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2063632258897252352",
+              "start": 3,
+              "username": "Lanan_2984"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103515776254980241",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103478789640782120",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lanan_2984: 100fo抽奖\n因为没办法寄东西所以我折现了\n一等奖：35r\n二等奖：20r\n三等奖：15r\n还请不要嫌弃\n关注转帖，截止10.1"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063632258897252352",
+        "conversation_id": "2103478789640782120",
+        "created_at": "2026-09-25T13:36:38.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T14:36:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103478789640782120"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2103478789640782120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 860,
+          "like_count": 28,
+          "quote_count": 1,
+          "reply_count": 12,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "100fo抽奖\n因为没办法寄东西所以我折现了\n一等奖：35r\n二等奖：20r\n三等奖：15r\n还请不要嫌弃\n关注转帖，截止10.1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T15:29:10.000Z",
+        "description": "出厂日期2010.2.17，hrt2026.9.11；可以叫我谢雨或者糖衣，现实是巨无敌内向小屁孩！欢迎来找我聊天呀！（求你们了找我聊天吧😭）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiedielianyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiedielianyu",
+                "start": 0,
+                "url": "https://t.co/aSuxbuRed6"
+              }
+            ]
+          }
+        },
+        "id": "2016171535179120642",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2103515776254980241",
+        "name": "谢蝶恋雨🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069391030567510394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016171535179120642/1776142962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102734110351593473/B_VVPh4D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 331,
+          "following_count": 74,
+          "like_count": 588,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 815
+        },
+        "url": "https://t.co/aSuxbuRed6",
+        "username": "xiedielianyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-07T14:44:01.000Z",
+        "description": "双相/INFP/负面/性格不好/od/自残/友同友全部/泛性恋/🚪30/喜欢所有善良的人^_^\n匿名箱↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lanan64541",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lanan64541",
+                "start": 0,
+                "url": "https://t.co/2wJQT6RK5G"
+              }
+            ]
+          }
+        },
+        "id": "2063632258897252352",
+        "is_identity_verified": false,
+        "location": "墓地",
+        "most_recent_tweet_id": "2103490801049452633",
+        "name": "蓝桉",
+        "pinned_tweet_id": "2100147120758260116",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063632258897252352/1781313975",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100621224837808129/lYxw6kyO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 107,
+          "like_count": 304,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 298
+        },
+        "url": "https://t.co/2wJQT6RK5G",
+        "username": "Lanan_2984",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

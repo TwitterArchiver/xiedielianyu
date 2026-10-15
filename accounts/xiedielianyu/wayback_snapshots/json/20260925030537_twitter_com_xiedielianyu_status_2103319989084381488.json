@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2016171535179120642",
+    "conversation_id": "2103148379081715953",
+    "created_at": "2026-09-25T03:05:37.000Z",
+    "display_text_range": [
+      22,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-25T04:05:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103319989084381488"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1737507370031611904",
+          "start": 0,
+          "username": "Dadey1444"
+        },
+        {
+          "end": 21,
+          "id": "2092667492531605504",
+          "start": 11,
+          "username": "aginlab64"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103319989084381488",
+    "in_reply_to_user_id": "1737507370031611904",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103297977192452520",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dadey1444 @aginlab64 只允许自己骂别人不允许别人骂自己？这不妥妥独裁？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2016171535179120642",
+        "conversation_id": "2103148379081715953",
+        "created_at": "2026-09-25T03:05:37.000Z",
+        "display_text_range": [
+          22,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T04:05:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103319989084381488"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1737507370031611904",
+              "start": 0,
+              "username": "Dadey1444"
+            },
+            {
+              "end": 21,
+              "id": "2092667492531605504",
+              "start": 11,
+              "username": "aginlab64"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103319989084381488",
+        "in_reply_to_user_id": "1737507370031611904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103297977192452520",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dadey1444 @aginlab64 只允许自己骂别人不允许别人骂自己？这不妥妥独裁？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1737507370031611904",
+        "conversation_id": "2103148379081715953",
+        "created_at": "2026-09-25T01:38:09.000Z",
+        "display_text_range": [
+          11,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T02:38:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103297977192452520"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2092667492531605504",
+              "start": 0,
+              "username": "aginlab64"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103297977192452520",
+        "in_reply_to_user_id": "2092667492531605504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 45,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103200000423702894",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aginlab64 请冷静一点，可以不要骂我吗？这样显得你很没素质诶"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T15:29:10.000Z",
+        "description": "出厂日期2010.2.17，hrt2026.9.11；可以叫我谢雨或者糖衣，现实是巨无敌内向小屁孩！欢迎来找我聊天呀！（求你们了找我聊天吧😭）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiedielianyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiedielianyu",
+                "start": 0,
+                "url": "https://t.co/aSuxbuRed6"
+              }
+            ]
+          }
+        },
+        "id": "2016171535179120642",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2103319989084381488",
+        "name": "谢蝶恋雨🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069391030567510394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016171535179120642/1776142962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102734110351593473/B_VVPh4D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 329,
+          "following_count": 71,
+          "like_count": 587,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 813
+        },
+        "url": "https://t.co/aSuxbuRed6",
+        "username": "xiedielianyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-20T16:17:08.000Z",
+        "description": "生命·理性·希望·尊重\n我一直觉得共情力太强是一种病，那种空有悲悯之心却无救世之力的无助让自己太内耗了，直到听到过一句话 。“共情到底是诅咒还是奖赏”答：“是善良者的天赋”\n｜社會民主主義｜ENTP｜不自恨｜出廠於100年｜博愛｜無證含糖｜拒絕🔪🩸｜拒絕💊💉｜零度抑鬱｜",
+        "id": "1737507370031611904",
+        "is_identity_verified": false,
+        "location": "鹿目圆环私人药师回忆录",
+        "most_recent_tweet_id": "2103316258666205393",
+        "name": "晓虹焰🌹🇹🇼🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2099520342511530286",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1737507370031611904/1786456348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099521324117016577/8OIz4CpF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 340,
+          "following_count": 389,
+          "like_count": 1994,
+          "listed_count": 1,
+          "media_count": 115,
+          "tweet_count": 1272
+        },
+        "url": "",
+        "username": "Dadey1444",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T17:37:45.000Z",
+        "description": "自由左｜MtX/F•non-binary🍥｜泛性恋｜LGBTQIA➕｜容貌焦虑中😭｜民国99年出厂｜\n无证hrt26.6.16｜人称代词偏向she/her｜想要互fo｜ACGN享受者｜坐标沪上欢迎来找我玩｜天残也不算年龄党\n民社|卢森堡｜粉蛆劳保右逼你们的🐎怎么死了｜有限接纳毛左\n不发表大量政治言论",
+        "id": "2092667492531605504",
+        "is_identity_verified": false,
+        "location": "康米天国",
+        "most_recent_tweet_id": "2103319000453361996",
+        "name": "兰比密西西🏳️‍⚧️☭🏳️‍🌈",
+        "pinned_tweet_id": "2100987491260235954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092667492531605504/1788786684",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100603444621094912/gBFsVr6D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 620,
+          "following_count": 967,
+          "like_count": 8812,
+          "listed_count": 2,
+          "media_count": 20,
+          "tweet_count": 1213
+        },
+        "url": "",
+        "username": "aginlab64",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

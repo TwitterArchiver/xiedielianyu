@@ -1,0 +1,386 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2103032807371251712",
+        "3_2103032815894093824",
+        "3_2103032824374894593",
+        "3_2103032832801361920"
+      ]
+    },
+    "author_id": "2016171535179120642",
+    "conversation_id": "2102989717994144056",
+    "created_at": "2026-09-24T08:04:36.000Z",
+    "display_text_range": [
+      11,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-24T09:04:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103032839390568601"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1737507370031611904",
+          "start": 0,
+          "username": "Dadey1444"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sPYQ2y73hI",
+          "end": 151,
+          "expanded_url": "https://x.com/xiedielianyu/status/2103032839390568601/photo/1",
+          "media_key": "3_2103032807371251712",
+          "start": 128,
+          "url": "https://t.co/sPYQ2y73hI"
+        },
+        {
+          "display_url": "pic.x.com/sPYQ2y73hI",
+          "end": 151,
+          "expanded_url": "https://x.com/xiedielianyu/status/2103032839390568601/photo/1",
+          "media_key": "3_2103032815894093824",
+          "start": 128,
+          "url": "https://t.co/sPYQ2y73hI"
+        },
+        {
+          "display_url": "pic.x.com/sPYQ2y73hI",
+          "end": 151,
+          "expanded_url": "https://x.com/xiedielianyu/status/2103032839390568601/photo/1",
+          "media_key": "3_2103032824374894593",
+          "start": 128,
+          "url": "https://t.co/sPYQ2y73hI"
+        },
+        {
+          "display_url": "pic.x.com/sPYQ2y73hI",
+          "end": 151,
+          "expanded_url": "https://x.com/xiedielianyu/status/2103032839390568601/photo/1",
+          "media_key": "3_2103032832801361920",
+          "start": 128,
+          "url": "https://t.co/sPYQ2y73hI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103032839390568601",
+    "in_reply_to_user_id": "1737507370031611904",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2103032807371251712"
+      },
+      {
+        "media_key": "3_2103032815894093824"
+      },
+      {
+        "media_key": "3_2103032824374894593"
+      },
+      {
+        "media_key": "3_2103032832801361920"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102989717994144056",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dadey1444 这就是为什么你不配用他的名字的原因\n你可以骂人也可以说拒绝负能量，但是你不能一边骂人一边说自己拒绝负能量，你可以整天只发极端观点不讨论生活，也可以说自己只想在合理范围内讨论日常生活，但是你不可以一边发表极端观点一边说自己只想讨论日常 https://t.co/sPYQ2y73hI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 138,
+        "media_key": "3_2103032807371251712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS95MipbIAA5fyo.jpg",
+        "width": 720
+      },
+      {
+        "height": 98,
+        "media_key": "3_2103032815894093824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS95NCZbYAADnwQ.jpg",
+        "width": 720
+      },
+      {
+        "height": 122,
+        "media_key": "3_2103032824374894593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS95Nh_aIAEVWYB.jpg",
+        "width": 720
+      },
+      {
+        "height": 72,
+        "media_key": "3_2103032832801361920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS95OBYb0AAvxbs.jpg",
+        "width": 162
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103032807371251712",
+            "3_2103032815894093824",
+            "3_2103032824374894593",
+            "3_2103032832801361920"
+          ]
+        },
+        "author_id": "2016171535179120642",
+        "conversation_id": "2102989717994144056",
+        "created_at": "2026-09-24T08:04:36.000Z",
+        "display_text_range": [
+          11,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T09:04:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103032839390568601"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1737507370031611904",
+              "start": 0,
+              "username": "Dadey1444"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sPYQ2y73hI",
+              "end": 151,
+              "expanded_url": "https://x.com/xiedielianyu/status/2103032839390568601/photo/1",
+              "media_key": "3_2103032807371251712",
+              "start": 128,
+              "url": "https://t.co/sPYQ2y73hI"
+            },
+            {
+              "display_url": "pic.x.com/sPYQ2y73hI",
+              "end": 151,
+              "expanded_url": "https://x.com/xiedielianyu/status/2103032839390568601/photo/1",
+              "media_key": "3_2103032815894093824",
+              "start": 128,
+              "url": "https://t.co/sPYQ2y73hI"
+            },
+            {
+              "display_url": "pic.x.com/sPYQ2y73hI",
+              "end": 151,
+              "expanded_url": "https://x.com/xiedielianyu/status/2103032839390568601/photo/1",
+              "media_key": "3_2103032824374894593",
+              "start": 128,
+              "url": "https://t.co/sPYQ2y73hI"
+            },
+            {
+              "display_url": "pic.x.com/sPYQ2y73hI",
+              "end": 151,
+              "expanded_url": "https://x.com/xiedielianyu/status/2103032839390568601/photo/1",
+              "media_key": "3_2103032832801361920",
+              "start": 128,
+              "url": "https://t.co/sPYQ2y73hI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103032839390568601",
+        "in_reply_to_user_id": "1737507370031611904",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103032807371251712"
+          },
+          {
+            "media_key": "3_2103032815894093824"
+          },
+          {
+            "media_key": "3_2103032824374894593"
+          },
+          {
+            "media_key": "3_2103032832801361920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102989717994144056",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dadey1444 这就是为什么你不配用他的名字的原因\n你可以骂人也可以说拒绝负能量，但是你不能一边骂人一边说自己拒绝负能量，你可以整天只发极端观点不讨论生活，也可以说自己只想在合理范围内讨论日常生活，但是你不可以一边发表极端观点一边说自己只想讨论日常 https://t.co/sPYQ2y73hI"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1737507370031611904",
+        "conversation_id": "2102989717994144056",
+        "created_at": "2026-09-24T05:13:15.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T06:13:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102989717994144056"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "我的跨观"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 87,
+              "expanded_url": "https://twitter.com/amber_medusozoa/status/2101365958480691561",
+              "start": 64,
+              "url": "https://t.co/bISNTBHvV9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102989717994144056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 67,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101365958480691561",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#我的跨观 也许我不配，因为我没法确确实实的救人。我只能劝，和破除权威。\n而且也不是所有人都值得我去救，我只救我心中的小圆们。 https://t.co/bISNTBHvV9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T15:29:10.000Z",
+        "description": "出厂日期2010.2.17，hrt2026.9.11；可以叫我谢雨或者糖衣，现实是巨无敌内向小屁孩！欢迎来找我聊天呀！（求你们了找我聊天吧😭）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiedielianyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiedielianyu",
+                "start": 0,
+                "url": "https://t.co/aSuxbuRed6"
+              }
+            ]
+          }
+        },
+        "id": "2016171535179120642",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2103032839390568601",
+        "name": "谢蝶恋雨🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069391030567510394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016171535179120642/1776142962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102734110351593473/B_VVPh4D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 304,
+          "following_count": 69,
+          "like_count": 583,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 809
+        },
+        "url": "https://t.co/aSuxbuRed6",
+        "username": "xiedielianyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-20T16:17:08.000Z",
+        "description": "生命·理性·希望·尊重\n我一直觉得共情力太强是一种病，那种空有悲悯之心却无救世之力的无助让自己太内耗了，直到听到过一句话 。“共情到底是诅咒还是奖赏”答：“是善良者的天赋”\n｜社會民主主義｜ENTP｜不自恨｜出廠於100年｜博愛｜無證含糖｜拒絕🔪🩸｜拒絕💊💉｜零度抑鬱｜",
+        "id": "1737507370031611904",
+        "is_identity_verified": false,
+        "location": "見瀧原自由市",
+        "most_recent_tweet_id": "2103003743755375041",
+        "name": "晓虹焰🌹🇹🇼🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2099520342511530286",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1737507370031611904/1786456348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099521324117016577/8OIz4CpF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328,
+          "following_count": 374,
+          "like_count": 1926,
+          "listed_count": 1,
+          "media_count": 111,
+          "tweet_count": 1189
+        },
+        "url": "",
+        "username": "Dadey1444",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

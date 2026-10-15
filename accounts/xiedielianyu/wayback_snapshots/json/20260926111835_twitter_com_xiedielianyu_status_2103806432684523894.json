@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2016171535179120642",
+    "conversation_id": "2103728040794821097",
+    "created_at": "2026-09-26T11:18:35.000Z",
+    "display_text_range": [
+      22,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T12:18:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103806432684523894"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2080942667484336128",
+          "start": 0,
+          "username": "dhdhaj6446"
+        },
+        {
+          "end": 21,
+          "id": "2090493219801120769",
+          "start": 12,
+          "username": "bo1109bo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103806432684523894",
+    "in_reply_to_user_id": "2080942667484336128",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103742680211788136",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dhdhaj6446 @bo1109bo 我焯牛逼"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2103742635009835008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTH-x8qbAAAOtkH.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2103742662792896513",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTH-zkKa4AEia0o.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2016171535179120642",
+        "conversation_id": "2103728040794821097",
+        "created_at": "2026-09-26T11:18:35.000Z",
+        "display_text_range": [
+          22,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T12:18:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103806432684523894"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2080942667484336128",
+              "start": 0,
+              "username": "dhdhaj6446"
+            },
+            {
+              "end": 21,
+              "id": "2090493219801120769",
+              "start": 12,
+              "username": "bo1109bo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103806432684523894",
+        "in_reply_to_user_id": "2080942667484336128",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103742680211788136",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dhdhaj6446 @bo1109bo 我焯牛逼"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2103742635009835008",
+            "3_2103742662792896513"
+          ]
+        },
+        "author_id": "2080942667484336128",
+        "conversation_id": "2103728040794821097",
+        "created_at": "2026-09-26T07:05:15.000Z",
+        "display_text_range": [
+          10,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T08:05:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103742680211788136"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2090493219801120769",
+              "start": 0,
+              "username": "bo1109bo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/D1tCX1NkaS",
+              "end": 52,
+              "expanded_url": "https://x.com/dhdhaj6446/status/2103742680211788136/photo/1",
+              "media_key": "3_2103742635009835008",
+              "start": 29,
+              "url": "https://t.co/D1tCX1NkaS"
+            },
+            {
+              "display_url": "pic.x.com/D1tCX1NkaS",
+              "end": 52,
+              "expanded_url": "https://x.com/dhdhaj6446/status/2103742680211788136/photo/1",
+              "media_key": "3_2103742662792896513",
+              "start": 29,
+              "url": "https://t.co/D1tCX1NkaS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103742680211788136",
+        "in_reply_to_user_id": "2090493219801120769",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2103742635009835008"
+          },
+          {
+            "media_key": "3_2103742662792896513"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 243,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103728040794821097",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bo1109bo 你那是二次合成品，我这直接就是😋😋😋 https://t.co/D1tCX1NkaS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T15:29:10.000Z",
+        "description": "出厂日期2010.2.17，hrt2026.9.11；可以叫我谢雨或者糖衣，现实是巨无敌内向小屁孩！欢迎来找我聊天呀！（求你们了找我聊天吧😭）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiedielianyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiedielianyu",
+                "start": 0,
+                "url": "https://t.co/aSuxbuRed6"
+              }
+            ]
+          }
+        },
+        "id": "2016171535179120642",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2103806432684523894",
+        "name": "谢蝶恋雨🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069391030567510394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016171535179120642/1776142962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102734110351593473/B_VVPh4D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 333,
+          "following_count": 74,
+          "like_count": 589,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 820
+        },
+        "url": "https://t.co/aSuxbuRed6",
+        "username": "xiedielianyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-25T09:07:02.000Z",
+        "description": "中度抑郁      C₁₈H₂₄O₂          化学爱好者喜欢做点小实验",
+        "id": "2080942667484336128",
+        "is_identity_verified": false,
+        "location": "月球",
+        "most_recent_tweet_id": "2103785510779191688",
+        "name": "絡宸🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2080942667484336128/1789477368",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099846390151311362/Vb3ykZn1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 11,
+          "like_count": 30,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 34
+        },
+        "url": "",
+        "username": "dhdhaj6446",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T17:40:24.000Z",
+        "description": "个人药代，部分货物每周出售数量有限请谅解。定价收钱比较随缘肯定比他们低啊然后就是 反正我有的赚就行 不是要买很多很多很多的就不要跟我讲价格了",
+        "id": "2090493219801120769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103728040794821097",
+        "name": "辞",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092442727774576640/bJRzjiH2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 115,
+          "following_count": 56,
+          "like_count": 8,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 41
+        },
+        "url": "",
+        "username": "bo1109bo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
