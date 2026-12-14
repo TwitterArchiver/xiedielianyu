@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2016171535179120642",
+    "conversation_id": "2113927456738660602",
+    "created_at": "2026-10-24T22:29:20.000Z",
+    "display_text_range": [
+      24,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T23:29:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114122093587845610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1965246583379034117",
+          "start": 0,
+          "username": "hyunjennagua"
+        },
+        {
+          "end": 23,
+          "id": "2030529740000595969",
+          "start": 14,
+          "username": "zhimuzha"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114122093587845610",
+    "in_reply_to_user_id": "1965246583379034117",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113927456738660602",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hyunjennagua @zhimuzha 我也鸡肚了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1553,
+        "media_key": "3_2113927447943282689",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVYt0FebgAE-xWf.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2016171535179120642",
+        "conversation_id": "2113927456738660602",
+        "created_at": "2026-10-24T22:29:20.000Z",
+        "display_text_range": [
+          24,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T23:29:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114122093587845610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1965246583379034117",
+              "start": 0,
+              "username": "hyunjennagua"
+            },
+            {
+              "end": 23,
+              "id": "2030529740000595969",
+              "start": 14,
+              "username": "zhimuzha"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114122093587845610",
+        "in_reply_to_user_id": "1965246583379034117",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113927456738660602",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hyunjennagua @zhimuzha 我也鸡肚了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113927447943282689"
+          ]
+        },
+        "author_id": "1965246583379034117",
+        "conversation_id": "2113927456738660602",
+        "created_at": "2026-10-24T09:35:55.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T10:35:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113927456738660602"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2030529740000595969",
+              "start": 0,
+              "username": "zhimuzha"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nRLSuUX8lM",
+              "end": 50,
+              "expanded_url": "https://x.com/hyunjennagua/status/2113927456738660602/photo/1",
+              "media_key": "3_2113927447943282689",
+              "start": 27,
+              "url": "https://t.co/nRLSuUX8lM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113927456738660602",
+        "in_reply_to_user_id": "2030529740000595969",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113927447943282689"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 295,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "@zhimuzha zmzzww又对我这么好呢爱你呀 https://t.co/nRLSuUX8lM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T15:29:10.000Z",
+        "description": "出厂日期2010.2.17，hrt2026.9.11；可以叫我谢雨或者糖衣，现实是巨无敌内向小屁孩！欢迎来找我聊天呀！（求你们了找我聊天吧😭）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiedielianyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiedielianyu",
+                "start": 0,
+                "url": "https://t.co/aSuxbuRed6"
+              }
+            ]
+          }
+        },
+        "id": "2016171535179120642",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2114122093587845610",
+        "name": "谢蝶恋雨🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069391030567510394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016171535179120642/1776142962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102734110351593473/B_VVPh4D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 338,
+          "following_count": 76,
+          "like_count": 586,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 849
+        },
+        "url": "https://t.co/aSuxbuRed6",
+        "username": "xiedielianyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-09T02:51:21.000Z",
+        "description": "小号：@hyunjennnagua\n好闺蜜：@colleen_ab6642 @mikeas846141091🥰🥰🤤\n互fo私信\n🩸💊匿名👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "hyunjennnagua"
+              },
+              {
+                "end": 37,
+                "start": 22,
+                "username": "colleen_ab6642"
+              },
+              {
+                "end": 54,
+                "start": 38,
+                "username": "mikeas846141091"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jennie62981",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jennie62981",
+                "start": 0,
+                "url": "https://t.co/ia6I6dIa70"
+              }
+            ]
+          }
+        },
+        "id": "1965246583379034117",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2113940638727295018",
+        "name": "南瓜",
+        "pinned_tweet_id": "2111016573461024789",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965246583379034117/1776418168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052323306418626566/s5rMwD5k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2144,
+          "following_count": 1241,
+          "like_count": 12618,
+          "listed_count": 1,
+          "media_count": 516,
+          "tweet_count": 5836
+        },
+        "url": "https://t.co/ia6I6dIa70",
+        "username": "hyunjennagua",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-08T06:23:27.000Z",
+        "description": "zmzz是神\n赞美zmzz",
+        "id": "2030529740000595969",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114000155985031316",
+        "name": "枝木楂",
+        "pinned_tweet_id": "2093700456887517598",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030529740000595969/1789981097",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101959184472571904/7wIARNIJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 554,
+          "following_count": 85,
+          "like_count": 453,
+          "listed_count": 1,
+          "media_count": 38,
+          "tweet_count": 805
+        },
+        "url": "",
+        "username": "zhimuzha",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

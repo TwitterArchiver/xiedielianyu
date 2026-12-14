@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2016171535179120642",
+    "conversation_id": "2112648358150201569",
+    "created_at": "2026-10-21T21:19:05.000Z",
+    "display_text_range": [
+      10,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T22:19:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113017250726978021"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1662474877000118272",
+          "start": 0,
+          "username": "ruiximtf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113017250726978021",
+    "in_reply_to_user_id": "1662474877000118272",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112648358150201569",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ruiximtf 找朋友的哥哥姐姐假装是自己表哥表姐，我就是这样的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2112648348289351680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVGier8aQAAkGek.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2016171535179120642",
+        "conversation_id": "2112648358150201569",
+        "created_at": "2026-10-21T21:19:05.000Z",
+        "display_text_range": [
+          10,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T22:19:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113017250726978021"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1662474877000118272",
+              "start": 0,
+              "username": "ruiximtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113017250726978021",
+        "in_reply_to_user_id": "1662474877000118272",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112648358150201569",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ruiximtf 找朋友的哥哥姐姐假装是自己表哥表姐，我就是这样的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112648348289351680"
+          ]
+        },
+        "author_id": "1662474877000118272",
+        "conversation_id": "2112648358150201569",
+        "created_at": "2026-10-20T20:53:14.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T21:53:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112648358150201569"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/A8qB5eMUHy",
+              "end": 103,
+              "expanded_url": "https://x.com/ruiximtf/status/2112648358150201569/photo/1",
+              "media_key": "3_2112648348289351680",
+              "start": 80,
+              "url": "https://t.co/A8qB5eMUHy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112648358150201569",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112648348289351680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1852,
+          "like_count": 33,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "求助贴：拜托谁能告诉窝在没有家长的前提下未成年怎么去看下精神科医生啊 窝已经靠喝酒睡觉防止发疯大半年了 现在喝酒都不管用了还是睡不着而且窝感觉窝随时能发疯了靠 https://t.co/A8qB5eMUHy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T15:29:10.000Z",
+        "description": "出厂日期2010.2.17，hrt2026.9.11；可以叫我谢雨或者糖衣，现实是巨无敌内向小屁孩！欢迎来找我聊天呀！（求你们了找我聊天吧😭）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiedielianyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiedielianyu",
+                "start": 0,
+                "url": "https://t.co/aSuxbuRed6"
+              }
+            ]
+          }
+        },
+        "id": "2016171535179120642",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2113017250726978021",
+        "name": "谢蝶恋雨🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069391030567510394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016171535179120642/1776142962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102734110351593473/B_VVPh4D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 340,
+          "following_count": 77,
+          "like_count": 585,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 848
+        },
+        "url": "https://t.co/aSuxbuRed6",
+        "username": "xiedielianyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-27T15:04:50.000Z",
+        "description": "一个宅在家里的线虫/09休学中/好孤独呀欢迎来聊天互fo/日语学习ing！/看番和玩二游（原神/崩铁/啤酒烧烤/光遇…）来个人和喔说说话吧太无聊咯逃生舱@xi_ruiaha",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 86,
+                "start": 76,
+                "username": "xi_ruiaha"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ahamisaka",
+                "end": 23,
+                "expanded_url": "https://t.me/ahamisaka",
+                "start": 0,
+                "url": "https://t.co/SJMiqGcex1"
+              }
+            ]
+          }
+        },
+        "id": "1662474877000118272",
+        "is_identity_verified": false,
+        "location": "Tokyo Japan",
+        "most_recent_tweet_id": "2112974746136781040",
+        "name": "荠aha🍥",
+        "pinned_tweet_id": "1908938007543169070",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662474877000118272/1744129357",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975566499948732416/BV2Fq-Qc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1728,
+          "following_count": 1013,
+          "like_count": 2130,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 708
+        },
+        "url": "https://t.co/SJMiqGcex1",
+        "username": "ruiximtf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

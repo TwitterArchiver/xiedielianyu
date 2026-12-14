@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2016171535179120642",
+    "conversation_id": "2112485695478788568",
+    "created_at": "2026-10-20T19:59:49.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T20:59:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112634915502379190"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1766084836572172288",
+          "start": 0,
+          "username": "Smertkakput12"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112634915502379190",
+    "in_reply_to_user_id": "1766084836572172288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112485695478788568",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Smertkakput12 妈妈"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2112485680614158336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEOiLobMAAGpzb.jpg",
+        "width": 472
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2112485680601559040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEOiLla8AAIcHY.jpg",
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2016171535179120642",
+        "conversation_id": "2112485695478788568",
+        "created_at": "2026-10-20T19:59:49.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T20:59:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112634915502379190"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1766084836572172288",
+              "start": 0,
+              "username": "Smertkakput12"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112634915502379190",
+        "in_reply_to_user_id": "1766084836572172288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112485695478788568",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Smertkakput12 妈妈"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112485680614158336",
+            "3_2112485680601559040"
+          ]
+        },
+        "author_id": "1766084836572172288",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112485695478788568",
+        "created_at": "2026-10-20T10:06:52.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T11:06:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112485695478788568"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/j8Sn2oePUd",
+              "end": 27,
+              "expanded_url": "https://x.com/Smertkakput12/status/2112485695478788568/photo/1",
+              "media_key": "3_2112485680614158336",
+              "start": 4,
+              "url": "https://t.co/j8Sn2oePUd"
+            },
+            {
+              "display_url": "pic.x.com/j8Sn2oePUd",
+              "end": 27,
+              "expanded_url": "https://x.com/Smertkakput12/status/2112485695478788568/photo/1",
+              "media_key": "3_2112485680601559040",
+              "start": 4,
+              "url": "https://t.co/j8Sn2oePUd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112485695478788568",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112485680614158336"
+          },
+          {
+            "media_key": "3_2112485680601559040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 81939,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 39,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "叫妈妈 https://t.co/j8Sn2oePUd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T15:29:10.000Z",
+        "description": "出厂日期2010.2.17，hrt2026.9.11；可以叫我谢雨或者糖衣，现实是巨无敌内向小屁孩！欢迎来找我聊天呀！（求你们了找我聊天吧😭）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiedielianyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiedielianyu",
+                "start": 0,
+                "url": "https://t.co/aSuxbuRed6"
+              }
+            ]
+          }
+        },
+        "id": "2016171535179120642",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2112634915502379190",
+        "name": "谢蝶恋雨🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069391030567510394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016171535179120642/1776142962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102734110351593473/B_VVPh4D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 339,
+          "following_count": 75,
+          "like_count": 585,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 846
+        },
+        "url": "https://t.co/aSuxbuRed6",
+        "username": "xiedielianyu",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-08T12:53:44.000Z",
+        "description": "女｜mha｜18歲家里蹲\n女同有对象\n拒绝男的/鉴证",
+        "id": "1766084836572172288",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112589180706721850",
+        "name": "林鴿TTttt",
+        "pinned_tweet_id": "2027639613045739521",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1766084836572172288/1749041300",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2029163126839754752/qrVxto-__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1483,
+          "following_count": 579,
+          "like_count": 2036,
+          "listed_count": 1,
+          "media_count": 173,
+          "tweet_count": 1452
+        },
+        "url": "",
+        "username": "Smertkakput12",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128094452468330496"
+      ]
+    },
+    "author_id": "2016171535179120642",
+    "conversation_id": "2128094478733082940",
+    "created_at": "2026-12-02T11:50:36.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T12:50:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128094478733082940"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/2TzqLCE4vn",
+          "end": 26,
+          "expanded_url": "https://x.com/xiedielianyu/status/2128094478733082940/photo/1",
+          "media_key": "3_2128094452468330496",
+          "start": 3,
+          "url": "https://t.co/2TzqLCE4vn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128094478733082940",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128094452468330496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "没似 https://t.co/2TzqLCE4vn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2448,
+        "media_key": "3_2128094452468330496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiCoR_asAAUAPY.jpg",
+        "width": 3264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128094452468330496"
+          ]
+        },
+        "author_id": "2016171535179120642",
+        "conversation_id": "2128094478733082940",
+        "created_at": "2026-12-02T11:50:36.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T12:50:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128094478733082940"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2TzqLCE4vn",
+              "end": 26,
+              "expanded_url": "https://x.com/xiedielianyu/status/2128094478733082940/photo/1",
+              "media_key": "3_2128094452468330496",
+              "start": 3,
+              "url": "https://t.co/2TzqLCE4vn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128094478733082940",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128094452468330496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "没似 https://t.co/2TzqLCE4vn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T15:29:10.000Z",
+        "description": "出厂日期2010.2.17，hrt2026.9.11；可以叫我谢雨或者糖衣，现实是巨无敌内向小屁孩！欢迎来找我聊天呀！（求你们了找我聊天吧😭）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiedielianyu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xiedielianyu",
+                "start": 0,
+                "url": "https://t.co/aSuxbuRed6"
+              }
+            ]
+          }
+        },
+        "id": "2016171535179120642",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2128094478733082940",
+        "name": "谢蝶恋雨🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2069391030567510394",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016171535179120642/1776142962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102734110351593473/B_VVPh4D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 327,
+          "following_count": 71,
+          "like_count": 584,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 857
+        },
+        "url": "https://t.co/aSuxbuRed6",
+        "username": "xiedielianyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
